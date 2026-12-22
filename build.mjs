@@ -65,7 +65,6 @@ socialData.email.push(cyan("eswat2") + gray("@gmail.com"))
 // socialData.mastodon.push(gray("https://mstdn.social/") + cyan("@eswat42"))
 
 socialData.github.push(gray("https://github.com/") + cyan("eswat2"))
-socialData.github.push(gray("https://") + cyan("eswat2") + gray(".github.io"))
 socialData.npm.push(gray("https://npmjs.com/~") + cyan("eswat2"))
 
 socialData.domains.push(green("eswat2.app"))
