@@ -23,6 +23,7 @@ const tags = [
   "work",
   "oss",
   "email",
+  "home",
   "github",
   "linkedin",
   "mastodon",
@@ -64,6 +65,7 @@ socialData.email.push(cyan("eswat2") + gray("@gmail.com"))
 // socialData.mastodon.push(gray("https://me.dm/") + cyan("@eswat2"))
 // socialData.mastodon.push(gray("https://mstdn.social/") + cyan("@eswat42"))
 
+socialData.home.push(gray("https://") + cyan("eswat2") + gray(".dev"))
 socialData.github.push(gray("https://github.com/") + cyan("eswat2"))
 socialData.npm.push(gray("https://npmjs.com/~") + cyan("eswat2"))
 
@@ -74,16 +76,18 @@ socialData.domains.push(green("richardhess.dev"))
 
 socialData.linkedin.push(gray("https://www.linkedin.com/in/") + cyan("eswat"))
 socialData.resume.push(gray("https://mcp.") + cyan("eswat2") + gray(".app/resume"))
-socialData.resume.push(gray("https://") + cyan("eswat2") + gray(".dev"))
+socialData.resume.push(gray("https://") + cyan("eswat2") + gray(".dev/resume"))
 
 // socialData.code.push(gray("https://codesandbox.io/u/") + cyan("eswat2"))
 // socialData.angel.push(gray("https://angel.co/") + cyan("eswat2"))
 
-socialData.site.push(yellow("https://eswat2.app"))
-socialData.site.push(yellow("https://mcp.eswat2.app/intro"))
-socialData.site.push(yellow("https://poker.eswat2.app/about"))
-socialData.site.push(yellow("https://retro.eswat2.app/about"))
-socialData.site.push(yellow("https://sudoku.eswat2.app/about"))
+socialData.apps.push(yellow("https://eswat2.app"))
+socialData.apps.push(yellow("https://mcp.eswat2.app/intro"))
+socialData.apps.push(yellow("https://poker.eswat2.app/about"))
+socialData.apps.push(yellow("https://retro.eswat2.app/about"))
+socialData.apps.push(yellow("https://sudoku.eswat2.app/about"))
+socialData.apps.push(yellow("https://icons.eswat2.app"))
+socialData.apps.push(yellow("https://xplor.eswat2.app"))
 // socialData.app.push(yellow("https://sudoku.eswat2.app/api-sample"))
 
 socialData.solid.push(magenta("https://autos-sld.vercel.app"))
@@ -104,6 +108,7 @@ const data = {
     code: whiteBold("      coding:"),
     domains: whiteBold("     domains:"),
     github: whiteBold("      gitHub:"),
+    home: whiteBold("        home:"),
     email: whiteBold("       email:"),
     linkedin: whiteBold("    linkedIn:"),
     lit: whiteBold("         lit:"),
